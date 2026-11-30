@@ -9,21 +9,21 @@ theme: jekyll-theme-minimal
 
 
 permalink: pretty
-exclude:
-- node_modules/
-- '*.gemspec'
-- '*.gem'
-- Gemfile.lock
-- package.json
-- package-lock.json
-- LICENSE
-- lib/
-- bin/
-- README.md
-- Rakefile
-- docs/tests/
-- scripts/
-- drafts/
+# exclude:
+# - node_modules/
+# - '*.gemspec'
+# - '*.gem'
+# - Gemfile.lock
+# - package.json
+# - package-lock.json
+# - LICENSE
+# - lib/
+# - bin/
+# - README.md
+# - Rakefile
+# - docs/tests/
+# - scripts/
+# - drafts/
 
 
 # Enable or disable the site search
