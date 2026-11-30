@@ -1,5 +1,3 @@
-% # asadmzmn.github.io
-
 # Md Asaduzzaman, Ph.D.
 
 #### Technical Skills: Python, SQL, AWS, Snowflake, MATLAB
