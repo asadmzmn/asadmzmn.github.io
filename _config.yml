@@ -1,14 +1,24 @@
-title: About
-description: My website
-# logo: /assets/img/headshot_circle.png
-#description: text below image
-# show_downloads: true
+title: Md Asaduzzaman, Ph.D.
+description: Physicist, superconducting and quantum materials
 baseurl: ""
-url: https://asadmzmn.github.io/
+url: https://asadmzmn.github.io
 theme: jekyll-theme-minimal
-
-
 permalink: pretty
+
+author:
+  name: Md Asaduzzaman
+  role: Research Assistant, University of Victoria
+  location: Vancouver, BC, Canada
+  photo: /assets/img/DSC_5324.jpg
+  links:
+    - { title: "Email",          icon: "fa-regular fa-envelope", url: "mailto:asadm@uvic.ca" }
+    - { title: "Google Scholar", icon: "fa-solid fa-graduation-cap", url: "https://scholar.google.com/" }
+    - { title: "ORCID",          icon: "fa-brands fa-orcid", url: "https://orcid.org/" }
+    - { title: "LinkedIn",       icon: "fa-brands fa-linkedin", url: "https://linkedin.com/in/" }
+    - { title: "GitHub",         icon: "fa-brands fa-github", url: "https://github.com/asadmzmn" }
+    - { title: "CV",             icon: "fa-regular fa-file-pdf", url: "/assets/cv.pdf" }
+
+
 # exclude:
 # - node_modules/
 # - '*.gemspec'
