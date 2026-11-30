@@ -3,8 +3,8 @@ description: My website
 # logo: /assets/img/headshot_circle.png
 #description: text below image
 # show_downloads: true
-baseurl: ""
-url: https://asadmzmn.github.io
+# baseurl: ""
+# url: https://asadmzmn.github.io/
 theme: jekyll-theme-minimal
 
 
