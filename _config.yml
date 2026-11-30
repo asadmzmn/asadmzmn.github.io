@@ -19,21 +19,21 @@ author:
     - { title: "CV",             icon: "fa-regular fa-file-pdf", url: "/assets/cv.pdf" }
 
 
-# exclude:
-# - node_modules/
-# - '*.gemspec'
-# - '*.gem'
-# - Gemfile.lock
-# - package.json
-# - package-lock.json
-# - LICENSE
-# - lib/
-# - bin/
-# - README.md
-# - Rakefile
-# - docs/tests/
-# - scripts/
-# - drafts/
+exclude:
+- node_modules/
+- '*.gemspec'
+- '*.gem'
+- Gemfile.lock
+- package.json
+- package-lock.json
+- LICENSE
+- lib/
+- bin/
+- README.md
+- Rakefile
+- docs/tests/
+- scripts/
+- drafts/
 
 
 # Enable or disable the site search
