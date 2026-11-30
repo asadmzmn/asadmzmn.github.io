@@ -1,23 +1,9 @@
-
 title: Md Asaduzzaman, Ph.D.
 description: Physicist, superconducting and quantum materials
 baseurl: ""
 url: https://asadmzmn.github.io
 theme: jekyll-theme-minimal
 permalink: pretty
-
-# Navigation menu
-navigation:
-  - title: About
-    url: /
-  - title: Education
-    url: /education/
-  - title: Research
-    url: /research/
-  - title: Publications
-    url: /publications/
-  - title: Contact
-    url: /contact/
 
 author:
   name: Md Asaduzzaman
@@ -50,29 +36,51 @@ exclude:
 - drafts/
 
 
-# Search configuration
+# Enable or disable the site search
+# Supports true (default) or false
 search_enabled: true
 search:
+  # Split pages into sections that can be searched individually
+  # Supports 1 - 6, default: 2
   heading_level: 2
+  # Maximum amount of previews per search result
+  # Default: 3
   previews: 2
+  # Maximum amount of words to display before a matched word in the preview
+  # Default: 5
   preview_words_before: 3
+  # Maximum amount of words to display after a matched word in the preview
+  # Default: 10
   preview_words_after: 3
+  # Set the search token separator
+  # Default: /[\s\-/]+/
+  # Example: enable support for hyphenated search words
   tokenizer_separator: /[\s/]+/
+  # Display the relative url in search results
+  # Supports true (default) or false
   rel_url: true
+  # Enable or disable the search button that appears in the bottom right corner of every page
+  # Supports true or false (default)
   button: false
 
-# Heading anchors
+# Enable or disable heading anchors
 heading_anchors: true
 
-# Auxiliary links
+# Makes Aux links open in a new tab. Default is false
 aux_links_new_tab: false
-nav_sort: case_sensitive
 
-# Footer
+# Sort order for navigation links
+# nav_sort: case_insensitive # default, equivalent to nil
+nav_sort: case_sensitive # Capital letters sorted before lowercase
+
+# Footer content
+# appears at the bottom of every page's main content
+
+# Back to top link
 back_to_top: false
 back_to_top_text: Back to top
-footer_content: Copyright &copy; 2020-2025 Ryan M. L. McFadden.
 
+footer_content: Copyright &copy; 2020-2025 Ryan M. L. McFadden.
 
 # # Footer last edited timestamp
 # last_edit_timestamp: true # show or hide edit time - page must have `last_modified_date` defined in the frontmatter
