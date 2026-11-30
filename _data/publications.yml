@@ -1,0 +1,167 @@
+[
+  {
+    "type": "journal",
+    "authors": "Md Asaduzzaman, Ryan M L McFadden, Edward Thoeng, Yasmine Kalboussi, Ivana Curci, Thomas Proslier, Sarah R Dunsiger, W Andrew MacFarlane, Gerald D Morris, Ruohong Li, John O Ticknor, Robert E Laxdal, Tobias Junginger",
+    "title": "Superconducting properties of thin film $\\mathrmNb_\\mathrm1-x\\mathrmTi_\\mathrmx\\mathrmN$ studied via the NMR of implanted $^8$Li",
+    "venue": "J. Phys.: Condens. Matter",
+    "volume": "37",
+    "pages": "395701",
+    "year": "2025",
+    "doi": "",
+    "url": "https://dx.doi.org/10.1088/1361-648X/ae0287"
+  },
+  {
+    "type": "journal",
+    "authors": "Edward Thoeng, Md Asaduzzaman, Philipp Kolb, Ryan McFadden, Gerald Morris, John Ticknor, Sarah Dunsiger, Victoria Karner, Derek Fujimoto, Tobias Junginger, Robert Kiefl, W. MacFarlane, Ruohong Li, Suresh Saminathan, Robert Laxdal",
+    "title": "Depth-resolved characterization of Meissner screening breakdown in surface treated niobium",
+    "venue": "Sci. Rep.",
+    "volume": "14",
+    "pages": "",
+    "year": "2024",
+    "doi": "",
+    "url": "https://doi.org/10.1038/s41598-024-71724-5"
+  },
+  {
+    "type": "journal",
+    "authors": "Md Asaduzzaman, Ryan M L McFadden, Edward Thoeng, Robert E Laxdal, Tobias Junginger",
+    "title": "Measurements of the first-flux-penetration field in surface-treated and coated Nb: distinguishing between near-surface pinning and an interface energy barrier",
+    "venue": "Supercond. Sci. Technol.",
+    "volume": "37",
+    "pages": "085006",
+    "year": "2024",
+    "doi": "",
+    "url": "https://dx.doi.org/10.1088/1361-6668/ad54f3"
+  },
+  {
+    "type": "journal",
+    "authors": "Ryan M. L. McFadden, Md. Asaduzzaman, Tobias Junginger",
+    "title": "Comment on “Strong Meissner screening change in superconducting radio frequency cavities due to mild baking” [Appl. Phys. Lett. 104, 072601 (2014)]",
+    "venue": "Appl. Phys. Lett.",
+    "volume": "124",
+    "pages": "086101",
+    "year": "2024",
+    "doi": "",
+    "url": "https://doi.org/10.1063/5.0157000"
+  },
+  {
+    "type": "journal",
+    "authors": "Md Asaduzzaman, Ryan M L McFadden, Anne-Marie Valente-Feliciano, David R Beverstock, Andreas Suter, Zaher Salman, Thomas Prokscha, Tobias Junginger",
+    "title": "Evidence for current suppression in superconductor–superconductor bilayers",
+    "venue": "Supercond. Sci. Technol.",
+    "volume": "37",
+    "pages": "025002",
+    "year": "2023",
+    "doi": "",
+    "url": "https://dx.doi.org/10.1088/1361-6668/ad1462"
+  },
+  {
+    "type": "journal",
+    "authors": "Ryan M. L. McFadden, Md Asaduzzaman, Terry J. Buck, David L. Cortie, Martin H. Dehn, Sarah R. Dunsiger, Robert F. Kiefl, Robert E. Laxdal, C. D. Philip Levy, W. Andrew MacFarlane, Gerald D. Morris, Matthew R. Pearson, Edward Thoeng, Tobias Junginger",
+    "title": "Depth-resolved measurement of the Meissner screening profile in a niobium thin film from spin-lattice relaxation of the implanted $\\beta$-emitter $^8$Li",
+    "venue": "J. Appl. Phys.",
+    "volume": "134",
+    "pages": "163902",
+    "year": "2023",
+    "doi": "",
+    "url": "https://doi.org/10.1063/5.0175532"
+  },
+  {
+    "type": "journal",
+    "authors": "Ryan M. L. McFadden, Md Asaduzzaman, Thomas Prokscha, Zaher Salman, Andreas Suter, Tobias Junginger",
+    "title": "Depth-Resolved Measurements of the Meissner Screening Profile in Surface-Treated $\\mathrmNb$",
+    "venue": "Phys. Rev. Appl.",
+    "volume": "19",
+    "pages": "044018",
+    "year": "2023",
+    "doi": "",
+    "url": "https://link.aps.org/doi/10.1103/PhysRevApplied.19.044018"
+  },
+  {
+    "type": "journal",
+    "authors": "Edward Thoeng, Ryan M. L. McFadden, Suresh Saminathan, Gerald D. Morris, Philipp Kolb, Ben Matheson, Md Asaduzzaman, Richard Baartman, Sarah R. Dunsiger, Derek Fujimoto, Tobias Junginger, Victoria L. Karner, Spencer Kiy, Ruohong Li, Monika Stachura, John O. Ticknor, Robert F. Kiefl, W. Andrew MacFarlane, Robert E. Laxdal",
+    "title": "A new high parallel-field spectrometer at TRIUMF’s $\\beta$-NMR facility",
+    "venue": "Rev. Sci. Instrum.",
+    "volume": "94",
+    "pages": "023305",
+    "year": "2023",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "type": "conference",
+    "authors": "M. Asaduzzaman, T. Junginger, R.E. Laxdal, R.M.L. McFadden, E. Thoeng",
+    "title": "Muon Spin Rotation Studies of Bilayer Superconductors and Low Temperature Baked Niobium",
+    "venue": "Proc. 21th Int. Conf. RF Supercond. (SRF'23)",
+    "volume": "",
+    "pages": "62–66",
+    "year": "2023",
+    "doi": "",
+    "url": "https://jacow.org/srf2023/papers/mopmb005.pdf"
+  },
+  {
+    "type": "journal",
+    "authors": "Name, Name",
+    "title": "Measurement of the Maximum Field in the Meissner State of Multilayer Superconductor for SRF Application",
+    "venue": "",
+    "volume": "",
+    "pages": "",
+    "year": "2023",
+    "doi": "",
+    "url": "https://mis.triumf.ca/science/experiment/view/M2265"
+  },
+  {
+    "type": "journal",
+    "authors": "",
+    "title": "",
+    "venue": "",
+    "volume": "",
+    "pages": "",
+    "year": "",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "type": "journal",
+    "authors": "",
+    "title": "",
+    "venue": "",
+    "volume": "",
+    "pages": "",
+    "year": "",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "type": "journal",
+    "authors": "",
+    "title": "",
+    "venue": "",
+    "volume": "",
+    "pages": "",
+    "year": "",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "type": "journal",
+    "authors": "",
+    "title": "",
+    "venue": "",
+    "volume": "",
+    "pages": "",
+    "year": "",
+    "doi": "",
+    "url": ""
+  },
+  {
+    "type": "journal",
+    "authors": "",
+    "title": "",
+    "venue": "",
+    "volume": "",
+    "pages": "",
+    "year": "",
+    "doi": "",
+    "url": ""
+  }
+]

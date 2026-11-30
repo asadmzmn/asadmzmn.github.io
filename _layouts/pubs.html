@@ -1,0 +1,11 @@
+{% assign list = site.data.publications | where: "type", include.type %}
+<ol class="pubs" reversed>
+{% for p in list %}
+  <li>
+    {{ p.authors | replace: "Md Asaduzzaman", "<strong>Md Asaduzzaman</strong>" }},
+    “{{ p.title }},” <em>{{ p.venue }}</em>{% if p.volume != "" %}, {{ p.volume }}{% endif %}{% if p.pages != "" %}, {{ p.pages }}{% endif %}
+    ({{ p.year }}).
+    {% if p.doi != "" %}<a href="https://doi.org/{{ p.doi }}">DOI</a>{% elsif p.url != "" %}<a href="{{ p.url }}">Link</a>{% endif %}
+  </li>
+{% endfor %}
+</ol>
