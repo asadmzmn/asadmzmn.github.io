@@ -1,0 +1,14 @@
+# main links
+main:
+  - title: "About"
+    # url: /about/
+  - title: "Profile"
+    url: /profile/
+  - title: "Research"
+    url: /research/
+  - title: "Contact"
+    url: /contact/
+  # - title: "Sample Collections"
+  #   url: /collection-archive/
+  # - title: "Sitemap"
+  #   url: /sitemap/

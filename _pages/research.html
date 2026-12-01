@@ -1,0 +1,42 @@
+---
+layout: archive
+permalink: /research/
+title: "Research"
+author_profile: true
+---
+
+<!-- {% capture written_year %}'None'{% endcapture %}
+{% for post in site.posts %}
+  {% capture year %}{{ post.date | date: '%Y' }}{% endcapture %}
+  {% if year != written_year %}
+    <h2 id="{{ year | slugify }}" class="archive__subtitle">{{ year }}</h2>
+    {% capture written_year %}{{ year }}{% endcapture %}
+  {% endif %}
+  {% include archive-single.html %}
+{% endfor %} -->
+
+
+{% include base_path %}
+
+{% capture overview_content %}
+  {% include research_overview.md %}
+{% endcapture %}
+
+<!-- <h2>Research Overview</h2> -->
+<div class="research-overview">
+  {{ overview_content | markdownify }}
+</div>
+
+<h2>Publications</h2>
+
+{% capture publications_content %}
+  {% include publications.md %}
+{% endcapture %}
+
+<div class="publication-list">
+  {{ publications_content | markdownify }}
+</div>
+
+<p class="scholar-note">
+  <a href="https://scholar.google.com/citations?user=YOUR-ID">Google Scholar Profile</a>
+</p>
