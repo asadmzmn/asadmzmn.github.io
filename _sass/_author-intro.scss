@@ -1,0 +1,47 @@
+// .author-intro,
+// .research-overview,
+// .publication-list,
+// .scholar-note {
+//   a {
+//     color: $link-color;
+//     text-decoration: underline;
+//     text-underline-offset: 3px;
+
+//     &:hover {
+//       color: darken($link-color, 15%);
+//       text-decoration-thickness: 2px;
+//     }
+
+//     &:visited {
+//       color: $link-color;
+//     }
+//   }
+// }
+
+
+.author-intro a,
+.research-overview a,
+.publication-list a,
+.scholar-note a,
+.archive a {
+  color: $link-color;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.author-intro a:hover,
+.research-overview a:hover,
+.publication-list a:hover,
+.scholar-note a:hover,
+.archive a:hover {
+  color: darken($link-color, 15%);
+  text-decoration-thickness: 2px;
+}
+
+.author-intro a:visited,
+.research-overview a:visited,
+.publication-list a:visited,
+.scholar-note a:visited,
+.archive a:visited {
+  color: $link-color;
+}

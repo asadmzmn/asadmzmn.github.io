@@ -1,133 +1,285 @@
-title: Md Asaduzzaman, Ph.D.
-description: Physicist, superconducting and quantum materials
-baseurl: ""
-url: https://asadmzmn.github.io
-theme: jekyll-theme-minimal
-permalink: pretty
+# Welcome to Jekyll!
+#
+# This config file is meant for settings that affect your entire site, values
+# which you are expected to set up once and rarely need to edit after that.
+# For technical reasons, this file is *NOT* reloaded automatically when you use
+# `jekyll serve`. If you change this file, please restart the server process.
 
+minimal_mistakes_skin    : "default" # "air", "aqua", "contrast", "dark", "dirt", "neon", "mint", "plum", "sunrise"
+
+# Site Settings
+locale                   : "en"
+title                    : "Md Asaduzzaman"
+title_separator          : "-"
+# name                     : "Md Asaduzzaman"
+description              : "Personal Website"
+url                      : https://asadmzmn.com # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
+baseurl                  : # the subpath of your site, e.g. "/blog"
+repository               : # GitHub username/repo-name e.g. "mmistakes/minimal-mistakes"
+teaser                   : # path of fallback teaser image, e.g. "/assets/images/500x300.png"
+# breadcrumbs            : false # true, false (default)
+words_per_minute         : 200
+comments:
+  provider               : # false (default), "disqus", "discourse", "facebook", "google-plus", "staticman", "staticman_v2" "custom"
+  disqus:
+    shortname            : # https://help.disqus.com/customer/portal/articles/466208-what-s-a-shortname-
+  discourse:
+    server               : # https://meta.discourse.org/t/embedding-discourse-comments-via-javascript/31963 , e.g.: meta.discourse.org
+  facebook:
+    # https://developers.facebook.com/docs/plugins/comments
+    appid                :
+    num_posts            : # 5 (default)
+    colorscheme          : # "light" (default), "dark"
+staticman:
+  allowedFields          : # ['name', 'email', 'url', 'message']
+  branch                 : # "master"
+  commitMessage          : # "New comment."
+  filename               : # comment-{@timestamp}
+  format                 : # "yml"
+  moderation             : # true
+  path                   : # "/_data/comments/{options.slug}" (default)
+  requiredFields         : # ['name', 'email', 'message']
+  transforms:
+    email                : # "md5"
+  generatedFields:
+    date:
+      type               : # "date"
+      options:
+        format           : # "iso8601" (default), "timestamp-seconds", "timestamp-milliseconds"
+reCaptcha:
+  siteKey                :
+  secret                 :
+atom_feed:
+  path                   : # blank (default) uses feed.xml
+search                   : # true, false (default)
+
+# SEO Related
+google_site_verification :
+bing_site_verification   :
+yandex_site_verification :
+naver_site_verification  :
+
+# Social Sharing
+twitter:
+  username               :
+facebook:
+  username               :
+  app_id                 :
+  publisher              :
+og_image                 : # Open Graph/Twitter default site image
+# For specifying social profiles
+# - https://developers.google.com/structured-data/customize/social-profiles
+social:
+  type                   : # Person or Organization (defaults to Person)
+  name                   : # If the user or organization name differs from the site's name
+  links: # An array of links to social media profiles
+
+# Analytics
+analytics:
+  provider               : false # false (default), "google", "google-universal", "custom"
+  google:
+    tracking_id          :
+
+
+# Site Author
 author:
-  name: Md Asaduzzaman
-  role: Research Assistant, University of Victoria
-  location: Vancouver, BC, Canada
-  photo: /assets/img/DSC_5324.jpg
-  links:
-    - { title: "Email",          icon: "fa-regular fa-envelope", url: "mailto:asadm@uvic.ca" }
-    - { title: "Google Scholar", icon: "fa-solid fa-graduation-cap", url: "https://scholar.google.com/" }
-    - { title: "ORCID",          icon: "fa-brands fa-orcid", url: "https://orcid.org/" }
-    - { title: "LinkedIn",       icon: "fa-brands fa-linkedin", url: "https://linkedin.com/in/" }
-    - { title: "GitHub",         icon: "fa-brands fa-github", url: "https://github.com/asadmzmn" }
-    - { title: "CV",             icon: "fa-regular fa-file-pdf", url: "/assets/cv.pdf" }
+  name     : "Md Asaduzzaman"
+  avatar   : "/assets/img/convocation-profile.jpg"
+  bio      : "Research Assistant, University of Victoria"
+  location : "Vancouver, BC, Canada"
+  # uri      : "https://asadmzmn.com"
+  # email    : "asadm@uvic.ca"
+  googlescholar: "WHPCTBwAAAAJ"
+  researchgate: "Md-Asaduzzaman-18"
+  orcid: "0000-0003-3050-208X"
+  linkedin : "masaduzz2"
+  github   : "asadmzmn"
 
 
+
+  # links:
+  #   - label: "Google Scholar"
+  #     icon: "fas fa-fw fa-graduation-cap"
+  #     url: "https://scholar.google.com/citations?user=YOUR_ID"
+  #   - label: "ORCID"
+  #     icon: "fab fa-fw fa-orcid"
+  #     url: "https://orcid.org/0000-0000-0000-0000"
+  #   - label: "CV"
+  #     icon: "fas fa-fw fa-file-pdf"
+  #     url: "/assets/cv.pdf"
+  # bio              : "I am an amazing person."
+  # location         : "Bangladesh"
+  # email            :
+  # url              : https://asadmzmn.com
+  # home             : # null (default), "absolute or relative url to link to author home"
+  # bitbucket        :
+  # codepen          :
+  # dribbble         :
+  # flickr           :
+  # facebook         :
+  # foursquare       :
+  # github           : # github username, "my_github_username"
+  # gitlab           :
+  # google_plus      :
+  # keybase          :
+  # instagram        :
+  # lastfm           :
+  # linkedin         : # "john-doe-12345678" (the last part of your profile url, e.g. https://www.linkedin.com/in/john-doe-12345678)
+  # pinterest        :
+  # soundcloud       :
+  # stackoverflow    : # "123456/username" (the last part of your profile url, e.g. https://stackoverflow.com/users/123456/username)
+  # steam            : # "steamId" (the last part of your profile url, e.g. https://steamcommunity.com/id/steamId/)
+  # tumblr           :
+  # twitter          :
+  # vine             :
+  # weibo            :
+  # xing             :
+  # youtube          : # "https://youtube.com/c/MichaelRoseDesign"
+
+
+# Reading Files
+include:
+  - .htaccess
+  - _pages
 exclude:
-- node_modules/
-- '*.gemspec'
-- '*.gem'
-- Gemfile.lock
-- package.json
-- package-lock.json
-- LICENSE
-- lib/
-- bin/
-- README.md
-- Rakefile
-- docs/tests/
-- scripts/
-- drafts/
+  - "*.sublime-project"
+  - "*.sublime-workspace"
+  - vendor
+  - .asset-cache
+  - .bundle
+  - .jekyll-assets-cache
+  - .sass-cache
+  - assets/js/plugins
+  - assets/js/_main.js
+  - assets/js/vendor
+  - Capfile
+  - CHANGELOG
+  - config
+  - Gemfile
+  - Gruntfile.js
+  - gulpfile.js
+  - LICENSE
+  - log
+  - node_modules
+  - package.json
+  - Rakefile
+  - README
+  - tmp
+  - /docs # ignore Minimal Mistakes /docs
+  - /test # ignore Minimal Mistakes /test
+keep_files:
+  - .git
+  - .svn
+encoding: "utf-8"
+markdown_ext: "markdown,mkdown,mkdn,mkd,md"
 
 
-# Enable or disable the site search
-# Supports true (default) or false
-search_enabled: true
-search:
-  # Split pages into sections that can be searched individually
-  # Supports 1 - 6, default: 2
-  heading_level: 2
-  # Maximum amount of previews per search result
-  # Default: 3
-  previews: 2
-  # Maximum amount of words to display before a matched word in the preview
-  # Default: 5
-  preview_words_before: 3
-  # Maximum amount of words to display after a matched word in the preview
-  # Default: 10
-  preview_words_after: 3
-  # Set the search token separator
-  # Default: /[\s\-/]+/
-  # Example: enable support for hyphenated search words
-  tokenizer_separator: /[\s/]+/
-  # Display the relative url in search results
-  # Supports true (default) or false
-  rel_url: true
-  # Enable or disable the search button that appears in the bottom right corner of every page
-  # Supports true or false (default)
-  button: false
-
-# Enable or disable heading anchors
-heading_anchors: true
-
-# Makes Aux links open in a new tab. Default is false
-aux_links_new_tab: false
-
-# Sort order for navigation links
-# nav_sort: case_insensitive # default, equivalent to nil
-nav_sort: case_sensitive # Capital letters sorted before lowercase
-
-# Footer content
-# appears at the bottom of every page's main content
-
-# Back to top link
-back_to_top: false
-back_to_top_text: Back to top
-
-footer_content: Copyright &copy; 2020-2025 Ryan M. L. McFadden.
-
-# # Footer last edited timestamp
-# last_edit_timestamp: true # show or hide edit time - page must have `last_modified_date` defined in the frontmatter
-# last_edit_time_format: "%b %e %Y at %I:%M %p" # uses ruby's time format: https://ruby-doc.org/stdlib-2.7.0/libdoc/time/rdoc/Time.html
+# Conversion
+markdown: kramdown
+highlighter: rouge
+lsi: false
+excerpt_separator: "\n\n"
+incremental: false
 
 
+# Markdown Processing
+kramdown:
+  input: GFM
+  hard_wrap: false
+  auto_ids: true
+  footnote_nr: 1
+  entity_output: as_char
+  toc_levels: 1..6
+  smart_quotes: lsquo,rsquo,ldquo,rdquo
+  enable_coderay: false
 
-# # Footer "Edit this page on GitHub" link text
-# gh_edit_link: false # show or hide edit this page link
-# gh_edit_link_text: Edit this page on GitHub
-# gh_edit_repository: https://github.com/rmlmcfadden/rmlmcfadden.github.io # the github URL for your repo
-# gh_edit_branch: main # the branch that your docs is served from
-# # gh_edit_source: docs # the source that your files originate from
-# gh_edit_view_mode: tree # "tree" or "edit" if you want the user to jump into the editor immediately
 
-# # Color scheme currently only supports "dark", "light"/nil (default), or a custom scheme that you define
-# color_scheme: light
+# Sass/SCSS
+sass:
+  sass_dir: _sass
+  style: compressed # http://sass-lang.com/documentation/file.SASS_REFERENCE.html#output_style
 
-# plugins:
-#   - jekyll-seo-tag
-#   - github-pages
-#   - jekyll-optional-front-matter
-#   - jekyll-default-layout
-#   - jekyll-relative-links
 
-# mathjax:
-#   source: https://cdnjs.cloudflare.com/ajax/libs/mathjax/2.7.5/latest.js?config=TeX-AMS_CHTML
-#   config: 'MathJax.Hub.Config({ TeX: { equationNumbers: { autoNumber: "AMS" } } })'
+# Outputting
+permalink: /:categories/:title/
+paginate: 5 # amount of posts to show
+paginate_path: /page:num/
+timezone: # https://en.wikipedia.org/wiki/List_of_tz_database_time_zones
+sticky_sidebar: true # sticky left sidebar (author profile)
 
-# markdown: kramdown
-# highlighter: rouge
 
-# kramdown:
-#   input: GFM
-#   math_engine: mathjax
-#   syntax_highlighter: rouge
-#   syntax_highlighter_opts:
-#     disable: false
-#     block:
-#       line_numbers: false
+# Plugins (previously gems:)
+plugins:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
 
-# compress_html:
-#   clippings: all
-#   comments: all
-#   endings: all
-#   startings: []
-#   blanklines: false
-#   profile: false
-#   # ignore:
-#   #   envs: all
+# mimic GitHub Pages with --safe
+whitelist:
+  - jekyll-paginate
+  - jekyll-sitemap
+  - jekyll-gist
+  - jekyll-feed
+  - jemoji
+
+
+# Archives
+#  Type
+#  - GitHub Pages compatible archive pages built with Liquid ~> type: liquid (default)
+#  - Jekyll Archives plugin archive pages ~> type: jekyll-archives
+#  Path (examples)
+#  - Archive page should exist at path when using Liquid method or you can
+#    expect broken links (especially with breadcrumbs enabled)
+#  - <base_path>/tags/my-awesome-tag/index.html ~> path: /tags/
+#  - <base_path/categories/my-awesome-category/index.html ~> path: /categories/
+#  - <base_path/my-awesome-category/index.html ~> path: /
+category_archive:
+  type: liquid
+  path: /categories/
+tag_archive:
+  type: liquid
+  path: /tags/
+# https://github.com/jekyll/jekyll-archives
+# jekyll-archives:
+#   enabled:
+#     - categories
+#     - tags
+#   layouts:
+#     category: archive-taxonomy
+#     tag: archive-taxonomy
+#   permalinks:
+#     category: /categories/:name/
+#     tag: /tags/:name/
+
+
+# HTML Compression
+# - http://jch.penibelst.de/
+compress_html:
+  clippings: all
+  ignore:
+    envs: development
+
+
+# Defaults
+defaults:
+  # _pages and everything else
+  - scope:
+      path: ""
+    values:
+      layout: single
+      author_profile: true
+      use_math: false
+  # _posts
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: single
+      author_profile: true
+      read_time: true
+      comments: # true
+      share: true
+      related: true
+      use_math: false

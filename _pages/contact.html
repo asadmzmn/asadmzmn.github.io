@@ -1,0 +1,16 @@
+---
+layout: single
+permalink: /contact/
+title: "Contact"
+author_profile: true
+---
+
+{% include base_path %}
+
+{% capture contact_content %}
+  {% include contact.md %}
+{% endcapture %}
+
+<div class="author-intro contact-content">
+  {{ contact_content | markdownify }}
+</div>

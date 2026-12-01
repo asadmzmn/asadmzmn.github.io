@@ -1,42 +1,42 @@
+---
+---
+
 <!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  {% seo %}
-  <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-</head>
-<body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="site-name" href="{{ '/' | relative_url }}">{{ site.title }}</a>
-      <nav>
-        {% for item in site.data.navigation %}
-          <a href="{{ item.url | relative_url }}"
-             class="{% if page.url == item.url %}active{% endif %}">{{ item.title }}</a>
-        {% endfor %}
-      </nav>
-    </div>
-  </header>
+<!--
+  Minimal Mistakes Jekyll Theme 4.8.0 by Michael Rose
+  Copyright 2017 Michael Rose - mademistakes.com | @mmistakes
+  Free for personal and commercial use under the MIT license
+  https://github.com/mmistakes/minimal-mistakes/blob/master/LICENSE.txt
+-->
+<html lang="{{ site.locale | slice: 0,2 | default: "en" }}" class="no-js">
+  <head>
+    {% include head.html %}
+    {% include head/custom.html %}
+  </head>
 
-  <div class="page">
-    <aside class="sidebar">
-      <img class="avatar" src="{{ site.author.photo | relative_url }}" alt="{{ site.author.name }}">
-      <h2>{{ site.author.name }}</h2>
-      <p class="role">{{ site.author.role }}</p>
-      <p><i class="fa-solid fa-location-dot"></i> {{ site.author.location }}</p>
-      <ul class="links">
-        {% for l in site.author.links %}
-          <li><a href="{{ l.url | relative_url }}"><i class="{{ l.icon }}"></i> {{ l.title }}</a></li>
-        {% endfor %}
-      </ul>
-    </aside>
+  <body class="layout--{{ page.layout | default: layout.layout }}{% if page.classes or layout.classes %}{{ page.classes | default: layout.classes | join: ' ' | prepend: ' ' }}{% endif %}">
 
-    <main class="content">
-      <h1>{{ page.title }}</h1>
+    {% include browser-upgrade.html %}
+    {% include masthead.html %}
+
+    <div class="initial-content">
       {{ content }}
-    </main>
-  </div>
-</body>
+    </div>
+
+    {% if site.search == true %}
+      <div class="search-content">
+        {% include search_form.html %}
+      </div>
+    {% endif %}
+
+    <div class="page__footer">
+      <footer>
+        {% include footer/custom.html %}
+        {% include footer.html %}
+      </footer>
+    </div>
+
+    {% include scripts.html %}
+
+  </body>
 </html>
